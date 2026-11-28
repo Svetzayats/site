@@ -19,6 +19,13 @@
       title: "Quotes",
       description: "Just some quotes I found interesting enough to copy-paste.",
     },
+    {
+      href: "/cc",
+      emoji: "🧭",
+      title: "Notepad",
+      description:
+        "Ideas I explore — from auth in development to happiness research.",
+    },
   ];
 
   const interests = [

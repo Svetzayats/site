@@ -8,6 +8,7 @@
     { href: "/blog", label: "Blog" },
     // { href: '/pensieve', label: 'Pensieve' },
     { href: '/quotes',   label: 'Quotes'   },
+    { href: "/cc", label: "Notepad" },
   ];
 </script>
 
