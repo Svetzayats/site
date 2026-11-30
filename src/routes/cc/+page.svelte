@@ -49,7 +49,7 @@
 </script>
 
 <svelte:head>
-  <title>Concepts — svetzayats</title>
+  <title>Notepad — svetzayats</title>
   <meta
     name="description"
     content="Concepts I explore — from auth in software to happiness research — collected from books, courses, anime and more."
