@@ -213,6 +213,18 @@
         {/if}
       </div>
 
+      <details class="rules">
+        <summary>How to play</summary>
+        <ul>
+          <li>Tap cards to select or unselect them, or add your own.</li>
+          <li>After <em>Start</em> the cards are locked — <em>Restart</em> resets progress.</li>
+          <li>
+            Marked card = <strong>1 point</strong>, your own (<span class="rules-badge">✦ 2</span>)
+            = <strong>2 points</strong>.
+          </li>
+        </ul>
+      </details>
+
       {#if game.started}
         <div class="toolbar">
           <p class="hint">Tap a card when you hear it. Your own cards are worth 2 points.</p>
@@ -453,6 +465,43 @@
     font-size: 1.1rem;
     font-weight: 600;
     color: var(--color-text-muted);
+  }
+
+  .rules {
+    margin-bottom: 1.25rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+  }
+
+  .rules summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-text);
+  }
+
+  .rules ul {
+    margin: 0.6rem 0 0;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .rules strong {
+    color: var(--color-text);
+  }
+
+  .rules-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--custom-from), var(--custom-to));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 
   .toolbar {
